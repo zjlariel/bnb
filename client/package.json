@@ -1,0 +1,22 @@
+{
+  "name": "@bnb/client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "bnb 浏览器客户端：Phaser 3 + TypeScript（建房入房 / 移动放泡 / 爆炸渲染 / 插值校正 / 断线重连）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "preview": "vite preview --port 5173",
+    "test": "node test/sync.test.mjs"
+  },
+  "dependencies": {
+    "@bnb/shared": "0.1.0",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}
