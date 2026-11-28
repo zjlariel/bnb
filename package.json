@@ -5,17 +5,21 @@
   "description": "泡泡堂式多人对战游戏首版（服务端 + 共享规则模块）",
   "workspaces": [
     "shared",
-    "server"
+    "server",
+    "client"
   ],
   "scripts": {
     "build": "tsc -b",
     "build:shared": "tsc -b shared",
     "build:server": "tsc -b server",
+    "build:client": "npm run build:shared && npm run -w client build",
+    "dev:client": "npm run -w client dev",
     "verify-rules": "npm run build:shared && node shared/test/replay-verify.js",
     "test:server": "npm run build && node server/test/room.test.js && node server/test/match.test.js && node server/test/gateway.test.js",
+    "test:client": "npm run -w client test",
     "test": "npm run verify-rules && npm run test:server",
     "start": "npm run build && node server/dist/index.js",
-    "clean": "rm -rf shared/dist server/dist shared/*.tsbuildinfo server/*.tsbuildinfo"
+    "clean": "rm -rf shared/dist server/dist client/dist shared/*.tsbuildinfo server/*.tsbuildinfo client/*.tsbuildinfo"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
