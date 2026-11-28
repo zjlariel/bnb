@@ -1,0 +1,11 @@
+{
+  "name": "@bnb/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "bnb 共享 TypeScript 模块：类型、地图格式、数值配置与纯规则模拟",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -b"
+  }
+}

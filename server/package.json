@@ -1,0 +1,15 @@
+{
+  "name": "@bnb/server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "bnb 房间联机服务：网关 + 房间逻辑进程（Node.js + WebSocket）",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@bnb/shared": "0.1.0",
+    "ws": "^8.18.0"
+  }
+}
